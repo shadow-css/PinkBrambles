@@ -23,7 +23,7 @@ color: #271d29; } }
 body {
 background: url('https://images.unsplash.com/photo-1634162691538-19b4983dc1e1?q=80&w=863&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D') center center / cover no-repeat fixed;
 background-size: cover;
-color: #f9b0f0; } }
+color: #271d29; } }
 
 ::-webkit-scrollbar {
 width: 7px;
