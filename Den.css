@@ -164,6 +164,7 @@ display: none !important;
 
 #comment::placeholder { color: #ffffff !important; }
 
+
 .comment {  
 background: linear-gradient(80deg, #698940 0%, #e5d88f 100%) !important;
 border: none !important;
@@ -365,11 +366,11 @@ text-shadow: 0px 0px 0px #cf9fc4 !important;
 
 
 
-
+/* Feature changes the color of the Event Banners */
 .feature {
-background: linear-gradient(180deg, #44174a 0%, #c48656 100%) !important;
+background: linear-gradient(180deg, #ed8789 0%, #77ce86 100%) !important;
 color: #ffffff !important;
-border: 9px double #ffffff !important;
+border: 4px ridge #ffffff !important;
 border-radius: 0px !important;
 }
 
